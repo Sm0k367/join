@@ -1,0 +1,59 @@
+<svg width="1200" height="630" viewBox="0 0 1200 630" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="1200" height="630" fill="#0f0f1a"/>
+  
+  <!-- Gradient background effect -->
+  <circle cx="300" cy="200" r="400" fill="url(#gradient1)" opacity="0.2"/>
+  <circle cx="900" cy="500" r="300" fill="url(#gradient2)" opacity="0.2"/>
+  
+  <!-- Noise texture overlay -->
+  <rect width="1200" height="630" fill="url(#noise)" opacity="0.05"/>
+  
+  <!-- Main content -->
+  <g transform="translate(600, 315)">
+    <!-- Logo/Title -->
+    <text x="0" y="-80" font-family="Arial" font-size="80" font-weight="900" fill="url(#gradient3)" text-anchor="middle">EPIC TECH AI</text>
+    
+    <!-- Tagline -->
+    <text x="0" y="0" font-family="Arial" font-size="36" fill="white" text-anchor="middle" opacity="0.9">The Ultimate AI Platform for Creators and Businesses</text>
+    
+    <!-- Features -->
+    <text x="0" y="80" font-family="Arial" font-size="24" fill="white" text-anchor="middle" opacity="0.7">AI Assistant • Content Creation • Smart Analytics</text>
+    
+    <!-- CTA -->
+    <rect x="-150" y="120" width="300" height="60" rx="30" fill="url(#gradient3)"/>
+    <text x="0" y="160" font-family="Arial" font-size="24" font-weight="bold" fill="white" text-anchor="middle">JOIN THE WAITLIST</text>
+  </g>
+  
+  <!-- Decorative elements -->
+  <circle cx="200" cy="200" r="10" fill="white" opacity="0.5"/>
+  <circle cx="1000" cy="200" r="10" fill="white" opacity="0.5"/>
+  <circle cx="200" cy="430" r="10" fill="white" opacity="0.5"/>
+  <circle cx="1000" cy="430" r="10" fill="white" opacity="0.5"/>
+  
+  <!-- Gradients and patterns -->
+  <defs>
+    <linearGradient id="gradient1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7928CA"/>
+      <stop offset="100%" stop-color="#2B86C5"/>
+    </linearGradient>
+    
+    <linearGradient id="gradient2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FF3CAC"/>
+      <stop offset="100%" stop-color="#784BA0"/>
+    </linearGradient>
+    
+    <linearGradient id="gradient3" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FF3CAC"/>
+      <stop offset="50%" stop-color="#784BA0"/>
+      <stop offset="100%" stop-color="#2B86C5"/>
+    </linearGradient>
+    
+    <pattern id="noise" width="100" height="100" patternUnits="userSpaceOnUse">
+      <filter id="noiseFilter">
+        <feTurbulence type="fractalNoise" baseFrequency="0.65" numOctaves="3" stitchTiles="stitch"/>
+      </filter>
+      <rect width="100" height="100" filter="url(#noiseFilter)"/>
+    </pattern>
+  </defs>
+</svg>
